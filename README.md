@@ -50,16 +50,16 @@
   <img src="captures/acid_live_v36.50.jpg" alt="369 ACID : la page LIVE, drums au doigt, PUNCH FX, ACID au doigt" width="38%">
 </p>
 
-- **303** : une ligne acid de 16 pas (accent, slide, notes longues), 4 motifs, gamme et mutation, un pad **SQUELCH** au doigt, ou au **geste** sur le téléphone (pencher, tourner)
+- **303** : une ligne acid de 16 pas (accent, slide, notes longues), 4 motifs, gamme et mutation, plusieurs formes d'onde (dont TRIANGLE et SUPERSAW) et un **2e oscillateur**, un pad **SQUELCH** au doigt, ou au **geste** sur le téléphone (pencher, tourner)
 - **Filtre 303** à diodes (à côté de LP, BP, HP), **WOW** sur les accents, **MOUVEMENTS** enregistrés et rejoués en boucle, **PHASER**, **FLANGER** et delay **PING-PONG** calés sur le tempo
-- **BASSE 808** : un sinus saturé avec glide, 3 formes d'onde, un **LFO JUNGLE** et un **SIDECHAIN** calés sur le tempo
+- **BASSE 808** : un sinus saturé avec glide, plusieurs formes d'onde (dont SAW), un 2e oscillateur pour la **REESE**, un **LFO JUNGLE** et un **SIDECHAIN** calés sur le tempo
 - **DRUMS** : **8 pistes de samples** (un kit 808 fourni, ou tes propres sons, fichier par fichier ou par dossier), **8 ou 16 pas**, un **effet par piste**, et des cases découpées en 2, 3, 4 ou 6 coups
-- **MODUL 369** : un **synthé modulaire** de 10 modules (2 oscillateurs, bruit + sample & hold, **SAMPLE**, filtre LP / BP / HP / 303, plieur d'onde, VCA, enveloppe, **LFO 369** et **SÉQ 369** de 3, 6, 9, 8 ou 16 pas, calés sur le tempo). Il sonne sans câble ; on branche **au doigt** ou à la souris (une sortie, puis une entrée). Il a 9 patchs prêts, et les notes du 303 et de la basse, le kick et le geste du téléphone peuvent le piloter. Le **SAMPLE** fait d'un son (un fichier, le micro, ou MODUL lui-même) une source du synthé.
+- **MODUL 369** : un **synthé modulaire** de 12 modules (2 oscillateurs, bruit + sample & hold, **SAMPLE** jusqu'à 4 voix, filtre LP / BP / HP / 303, 2 plieurs d'onde dont le **WAVEFOLDER**, VCA, **MULTIGRAIN** avec FREEZE, enveloppe, **LFO 369** et **SÉQ 369** de 3, 6, 9, 8 ou 16 pas, calés sur le tempo). Il sonne sans câble ; on branche **au doigt** ou à la souris (une sortie, puis une entrée), jusqu'à 4 câbles par prise. Il a **24 patchs** en 3 banques (TECHNO, ACID / PSY, AMBIENT / FX), et les notes du 303 et de la basse, le kick et le geste du téléphone peuvent le piloter. Le **SAMPLE** fait d'un son (un fichier, le micro, ou MODUL lui-même) une source du synthé.
 - **ACID · BASSE · DRUMS · MODUL** : un bouton lance chaque partie, et le STOP du PAD arrête tout
 - **LIVE** : une page pour jouer au doigt, avec les drums en NOTE REPEAT, 8 **PUNCH FX** tenus (loop, stutter, tape stop, à l'envers…) et la transposition en direct
-- Jouable sur la tablette, sur un téléphone ou sur un PC, à **2, 3 ou 4 doigts**, et au **geste** : chaque page a ses mouvements
+- Jouable sur la tablette, sur un téléphone ou sur un PC, à **2, 3 ou 4 doigts**, et au **geste** : chaque page a ses mouvements, et **GESTURE ALL** pilote d'un seul geste l'ACID, la BASSE, les DRUMS et MODUL ensemble
 
-## 🔊 LE SON SORT DE : un seul appareil joue
+## 🔊 LE SON SORT DE (SOUND FROM) : un seul appareil joue
 
 <p align="center">
   <img src="captures/son_sort_de_v36.62.jpg" alt="369 ACID sur téléphone : LE SON SORT DE TABLETTE, TÉLÉPHONE ou TÉL. SEUL, et les 5 voyants au vert" width="46%">
@@ -71,6 +71,7 @@
   - **TÉL. SEUL** ou **ORDI SEUL** : il joue sans tablette.
 - **Une seule source à la fois** : si un 2e appareil prend le son, le dernier gagne, et l'autre repasse en TABLETTE tout seul.
 - **5 voyants** (MOTEUR, DEMANDE, TABLETTE, SON, CALAGE) disent où ça bloque, et le **DÉCALAGE DE MODUL** (−5 / +5 ms) le cale à l'oreille.
+- Quand le Wi-Fi hésite, des fondus courts et une réserve qui s'adapte évitent les clics, et le son revient toujours au présent.
 
 ## 🖥️ Le PC : MODUL et l'ACID en grand
 
@@ -83,7 +84,9 @@
 - **ACID** : la 303 à gauche, le squelch et les mouvements à droite
 - À la souris : **glisser** une barre pour régler, la **molette** pour régler fin (Maj : plus vite)
 - **Tout tient à l'écran**, onglet par onglet, et un bouton **⛶ PLEIN ÉCRAN**
+- La page **SEQ** (touche X) : les 4 séquences sur un seul écran, éditables à la souris, et des **raccourcis clavier** (H les montre)
 - En **ORDI**, tout sort de la carte son du PC
+- Le serveur du PC et celui de la tablette **se relient tout seuls**, et une nouvelle version passe de l'un à l'autre
 
 ## 🔗 JAM : plusieurs appareils, un seul son
 
@@ -92,6 +95,12 @@
 - **Clé de session** : seuls les appareils qui ont la clé affichée au lancement peuvent se joindre au jam.
 
 ## 🎬 Démo
+
+<p align="center">
+  <a href="video/369_LAUNCHPAD_MODUL_x_DECKS_v36.71.mp4"><img src="captures/video_modul_decks_v36.71.jpg" alt="MODUL × DECKS : le rack de MODUL et ses câbles, puis les decks, la 808 et la 303 sur la tablette" width="32%"></a>
+  <br>
+  <a href="video/369_LAUNCHPAD_MODUL_x_DECKS_v36.71.mp4"><b>▶ MODUL × DECKS en 1 min / in 1 min</b></a> · un morceau lourd à 130 BPM : les decks, la 808 et la 303, puis la plongée dans MODUL (câbles, WAVEFOLDER, MULTIGRAIN) et deux vrais DROP (v36.71)
+</p>
 
 <p align="center">
   <a href="video/369_LAUNCHPAD_A_a_Z_v36.65.mp4"><img src="captures/video_A_a_Z_v36.65.jpg" alt="369 LAUNCHPAD de A à Z : la tablette, le 963 XY, 369 ACID, MODUL, LE SON SORT DE et la page PC" width="32%"></a>
@@ -126,9 +135,11 @@
 - **On the tablet**: 4 decks of tempo-synced loops with one fader per deck, three effect families (including 9 custom rhythmic **369 FX**), live macros (build, a true-silence drop, multi-speed stutter) and a mic tab.
 - **On the phone (963 XY)**: an XY remote with a **camera mode** (your hand becomes the finger) and a **voice mode** (pure, robot, harmonic, synth or pitch-shifted vocals played by the tablet). The phone's **jack works both ways**: the whole mix out to a speaker, or a mic in, straight into the vocoder, with a headphone return that can leave out your own voice.
 - **369 ACID**: a 303 acid line, an 808-style bass and an **8-track sample drum machine** (808 kit included, or load your own files or a whole folder), with one effect per track, triplet and sextuplet rolls, long notes, 4 patterns, scale-locked mutation, and a tempo-synced LFO and sidechain. A **LIVE** page for finger drumming (note repeat, 8 hold-to-play punch FX, live transpose), one button per part (ACID, BASS, DRUMS, MODUL), and per-page phone gestures. Multi-touch: 2 to 4 fingers at once.
-- **MODUL 369**: a modular synth inside the ACID: 10 modules (2 oscillators, noise + sample & hold, **SAMPLE**, LP / BP / HP / 303 filter, wavefolder, VCA, envelope, tempo-synced LFO 369 and SEQ 369 with 3, 6, 9, 8 or 16 steps). It plays without cables, you patch with your finger or the mouse, it has 9 ready-made patches, and the 303 and bass notes, the kick and the phone gesture can drive it.
+- **MODUL 369**: a modular synth inside the ACID: 12 modules (2 oscillators, noise + sample & hold, **SAMPLE** with up to 4 voices, LP / BP / HP / 303 filter, two wavefolders, VCA, a **MULTIGRAIN** grain cloud with freeze, envelope, tempo-synced LFO 369 and SEQ 369 with 3, 6, 9, 8 or 16 steps). It plays without cables, you patch with your finger or the mouse (up to 4 cables per input), it has 24 patches in 3 banks, and the 303 and bass notes, the kick and the phone gesture can drive it.
+- **GESTURE ALL** (phone): one gesture drives the ACID, BASS, DRUMS and MODUL together, each with its own page's moves.
 - **THE SOUND COMES FROM**: pick the one device that plays everything: the **tablet**, a **phone** (out of its jack) or a **PC** (out of its sound card), with or without the tablet. If a second device takes over, the last one wins and the other steps back on its own.
-- **PC page**: a 4th start button lays the ACID out for a computer screen: the MODUL rack large on the left, the open module, sequencer and output on the right, sized to the window, mouse-wheel fine tuning.
+- **PC page**: a 4th start button lays the ACID out for a computer screen: the MODUL rack large on the left, the open module, sequencer and output on the right, sized to the window, mouse-wheel fine tuning, a SEQ page with all 4 sequences, and keyboard shortcuts. The PC and tablet servers link up on their own.
+- The interface is in English.
 - **JAM mode**: several devices share one tempo set by the master. In "master output" mode, everyone's pads *and effects* play through a single speaker. A **session key** keeps strangers out.
 
 See **[NOUVEAUTES.md](NOUVEAUTES.md)** for the full progress log.

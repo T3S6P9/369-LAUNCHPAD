@@ -11,7 +11,83 @@
 
 ---
 
+## Décembre 2026
+
+### v36.73 · 4 décembre · le GESTE de MODUL réparé, GESTURE ALL
+- **Le GESTE de MODUL remarche.** Deux bugs le bloquaient :
+  - depuis la v36.69, le premier geste coupait le MULTIGRAIN ;
+  - en ORDI, les gestes du téléphone n'arrivaient jamais au PC qui calcule MODUL.
+- **Le geste glisse, sans marches.** Le téléphone envoie son geste toutes les 40 ms (avant : 70 ms), et MODUL le lisse. Quand on lâche, le son revient en douceur.
+- **GESTURE ALL**, une nouvelle page du téléphone : **un seul geste pilote ensemble l'ACID, la BASSE, les DRUMS et MODUL**, ceux qu'on allume. Chacun garde les mouvements de sa page :
+  - pencher en avant ou en arrière : le filtre de la 303, la coupure de la basse, le FILTRE DJ et le CUTOFF de MODUL bougent ensemble ;
+  - secouer : un coup de 303, une note de basse, un FILL et un coup de MODUL, en même temps ;
+  - lever d'un coup : tout monte d'une octave.
+- Un point suit le téléphone penché, et un cercle réagit à la secousse.
+
+<p align="center">
+  <img src="captures/geste_all_v36.73.jpg" alt="369 ACID v36.73 sur téléphone : la page GESTURE ALL, avec ACID, BASS, DRUMS et MODUL allumés et le point qui suit le téléphone" width="34%">
+</p>
+
+### v36.72 · 4 décembre · moins de retard quand le PC joue
+- En **ORDI** (le PC sort le son), le retard entre la tablette et la carte son du PC passe d'**environ 310 ms à environ 190 ms**, mesuré sur le banc d'essai, sans Wi-Fi.
+- La réserve de son du PC démarre plus petite et ne grandit que si le Wi-Fi hésite. La sortie son du PC passe en mode réactif, et la tablette envoie son son par morceaux de 10 ms.
+- La ligne d'état du PC affiche aussi le retard de la carte son.
+
+### Vidéo · 4 décembre · MODUL × DECKS
+- Une vidéo verticale d'une minute, construite comme un morceau lourd à 130 BPM : **[▶ MODUL × DECKS](video/369_LAUNCHPAD_MODUL_x_DECKS_v36.71.mp4)**.
+- D'abord les 64 boucles des decks, puis la 808 et le squelch de la 303. Ensuite, la plongée dans MODUL : les câbles, le WAVEFOLDER, le MULTIGRAIN et son FREEZE. **Deux vrais DROP**, puis tout ensemble.
+- C'est la vraie page de la tablette v36.71, et le son vient du launchpad lui-même.
+
+<p align="center">
+  <a href="video/369_LAUNCHPAD_MODUL_x_DECKS_v36.71.mp4"><img src="captures/video_modul_decks_v36.71.jpg" alt="La vidéo MODUL × DECKS : le rack de MODUL et ses câbles sur la tablette" width="30%"></a>
+</p>
+
+### v36.71 · 4 décembre · le PC revient au présent, la 808 plus forte
+- En ORDI, après un trou du Wi-Fi, le PC gardait le son arrivé en retard, et le retard s'additionnait jusqu'à plus d'une seconde. **Maintenant, il repart au présent**, avec une réserve qui reste entre 0,2 et 0,3 s. Une séquence qu'on lance ne démarre plus qu'avec ce petit retard.
+- **La 808 de l'ACID est plus forte de 6 dB.**
+- Le limiteur final du PC laisse de nouveau passer l'attaque des drums.
+
+### v36.70 · 4 décembre · plus de clics quand le Wi-Fi hésite
+- **Des fondus de 4 et 10 ms**, et une réserve de son qui grandit puis redescend toute seule : quand le Wi-Fi hésite, il n'y a plus de clic ni de coupure nette. Ça vaut pour le PC, 369 ACID, le 963 XY et la tablette en JAM.
+- Sur le PC, **MODUL est mélangé comme sur la tablette** : il n'arrive plus 3 dB trop fort, et le tout n'écrête plus.
+- L'enregistrement de MODUL ne perd plus de morceaux quand la page est occupée.
+- SAMPLE : plus de clic quand une note coupe la précédente.
+
+### v36.69 · 2 décembre · MODUL : WAVEFOLDER, MULTIGRAIN, 4 câbles par prise
+- Une nouvelle rangée **TEXTURE** dans MODUL :
+  - **WAVEFOLDER** : un plieur d'onde plus riche, placé avant le filtre (DRIVE, SYMMETRY, 1 à 4 étages, forme SINE ou TRIANGLE, MIX) ;
+  - **MULTIGRAIN** : un nuage de grains après le VCA, pris dans les 4 dernières secondes de MODUL ou dans le SAMPLE (POSITION, SIZE, DENSITY, PITCH, SPRAY, REVERSE, MIX), avec un **FREEZE** qui fige le son.
+- **Jusqu'à 4 câbles par prise** : ils s'additionnent, et chaque déclencheur compte. Par exemple, le KICK **et** la SÉQ relancent le SAMPLE.
+- **SAMPLE : 1 à 4 voix** : un nouveau coup ne coupe plus le son d'avant.
+- Le **MIC** et le **RESAMPLE** marchent depuis n'importe quel appareil.
+- Les deux nouveaux modules sont coupés au départ : les 24 patchs sonnent exactement comme avant.
+
+<p align="center">
+  <img src="captures/pc_multigrain_v36.69.jpg" alt="369 LAUNCHPAD v36.69, page PC : le rack MODUL avec la rangée TEXTURE (WAVEFOLDER, MULTIGRAIN) et le MULTIGRAIN ouvert à droite" width="88%">
+</p>
+
 ## Novembre 2026
+
+### Serveur v38 « SYMBIOSE » · 30 novembre · le PC et la tablette ensemble
+- **Un seul serveur** pour le PC et la tablette. Ils se trouvent et **se relient tout seuls** sur le Wi-Fi, en une seule session. Si l'un s'arrête, l'autre continue.
+- **La nouvelle version passe toute seule** : on la met sur un appareil, et l'autre la reçoit, avec un contrôle.
+- **Un code de liaison**, tapé une seule fois sur le PC : personne d'autre sur le Wi-Fi ne peut se relier.
+- Un **tableau de bord** sur le PC montre la liaison, les appareils, les versions et la régularité du son.
+
+### v36.68 · 28 novembre · la page SEQ, de nouvelles formes d'onde
+- **PC : la page SEQ** (touche X) : les 4 séquences (ACID, BASS, DRUMS, MODUL) sur un seul écran, éditables à la souris. Il y a aussi des **raccourcis clavier**, et la touche H les montre tous.
+- **303** : deux formes d'onde de plus, TRIANGLE et SUPERSAW, et un **2e oscillateur** avec sa propre forme.
+- **BASS** : la forme SAW, et un 2e oscillateur avec MIX et DETUNE, pour la **REESE**.
+- **SAMPLE** : 4 entrées (SPD, LVL, LEN, INV) et 3 sorties (ENV, END, HEAD) de plus.
+- **MOVES** : en ORDI, un mouvement fait sur le PC s'écrit là où on l'entend (avant : environ 300 ms trop tard).
+
+<p align="center">
+  <img src="captures/pc_seq_v36.68.jpg" alt="369 LAUNCHPAD v36.68, page PC : la page SEQ avec les séquences de l'ACID, de la BASS, des DRUMS et de MODUL" width="88%">
+</p>
+
+### v36.66 → v36.67 · 26 → 27 novembre · 24 patchs MODUL, l'appli en anglais
+- **MODUL : 24 patchs en 3 banques** : TECHNO, ACID / PSY et AMBIENT / FX.
+- **Toute l'appli passe en anglais** : la tablette, le 963 XY, 369 ACID, le PC, le menu de départ et les textes d'aide.
 
 ### Vidéo · 26 novembre · 369 LAUNCHPAD de A à Z
 - Une nouvelle vidéo, verticale, construite comme un morceau : **[▶ de A à Z](video/369_LAUNCHPAD_A_a_Z_v36.65.mp4)** (2 min, 130 BPM).
@@ -322,6 +398,10 @@
 ---
 
 ## 🔭 En préparation
+- **REVERB** et **DELAY**, comme modules de MODUL.
+- **Le PC calcule lui-même la 303, la basse et la 808**, pour que les gestes sur l'ACID répondent plus vite en ORDI.
+- Un onglet **FX** sur le PC, et des **ENTRÉES** dans MODUL : la 303, la basse, les drums et la tablette dans le modulaire.
+- Des **séquences longues** : 4, 8, 12 ou 16 temps.
 - Une **appli Android** : tout lancer d'un seul geste.
 - *(Le synthé 303 et le squelch au geste sont arrivés : voir v36.36 → v36.39.)*
 
@@ -329,6 +409,15 @@
 
 ## English (short)
 
+- **v36.73**: the MODUL **GESTURE** works again. A name clash broke the MULTIGRAIN after the first gesture, and in PC mode the phone's gestures never reached the PC. The gesture now glides, with no steps, and eases back when you let go. **GESTURE ALL**, a new phone page: one gesture drives the ACID, BASS, DRUMS and MODUL together (the ones you switch on), each with its own page's moves. Tilt and four filters move at once, shake and all four hit at once, lift and everything jumps an octave.
+- **v36.72**: in PC mode, the delay from the tablet to the PC's sound card drops from about 310 ms to about 190 ms (bench, no Wi-Fi). The status line also shows the sound card's own latency.
+- **Video (4 Dec)**: [MODUL × DECKS](video/369_LAUNCHPAD_MODUL_x_DECKS_v36.71.mp4), 1 min, a heavy 130 BPM track: the decks, the 808 and the 303, then a dive into MODUL (cables, wavefolder, multigrain freeze), with two real drops.
+- **v36.71**: in PC mode, the sound jumps back to the present after a Wi-Fi gap instead of piling up delay. The ACID 808 is 6 dB louder.
+- **v36.70**: 4 and 10 ms fades and a self-adjusting buffer: no more clicks when the Wi-Fi hesitates (PC, 369 ACID, 963 XY, JAM tablet). On the PC, MODUL is mixed like on the tablet, with no more clipping.
+- **v36.69**: MODUL gets a **TEXTURE** row: a richer **WAVEFOLDER** before the filter, and a **MULTIGRAIN** grain cloud with **FREEZE** after the VCA. Up to 4 cables per input, adding up. SAMPLE with 1 to 4 voices. MIC and RESAMPLE from any device.
+- **Server v38 "SYMBIOSE" (30 Nov)**: the PC and tablet servers find and link to each other in one session, a new version travels on its own, a one-time link code keeps others out, and a dashboard shows the link and the sound's steadiness.
+- **v36.68**: a **SEQ** page on the PC (all 4 sequences on one screen, mouse editing) and keyboard shortcuts. 303: TRIANGLE, SUPERSAW and a second oscillator. BASS: SAW and a second oscillator for the REESE. More SAMPLE inputs and outputs.
+- **v36.66 → v36.67**: 24 MODUL patches in 3 banks (TECHNO, ACID / PSY, AMBIENT / FX). The whole app is now in English.
 - **Video (26 Nov)**: [369 LAUNCHPAD from A to Z](video/369_LAUNCHPAD_A_a_Z_v36.65.mp4), 2 min, built like a track: on every DROP the sound jumps from the tablet to the phone, then to the PC.
 - **v36.65**: the PC page now fits the screen on every tab (MODUL, ACID, BASS, DRUMS, LIVE), LIVE and the open SAMPLE module on 2 columns, a **FULL SCREEN** button.
 - **v36.64**: a **PC page**. A 4th start button lays the ACID out for a computer screen, mouse first: the MODUL rack large on the left, the open module, sequencer, output and motion lanes on the right, everything on screen and sized to the window; mouse-wheel fine tuning (Shift: faster). **ORDI**: the PC receives the tablet's sound, computes MODUL and plays everything out of its sound card. **One source**: if a second device takes the sound, the last one wins and the other goes back to TABLET on its own.
@@ -357,7 +446,7 @@
 - **v36.32**: much steadier sound (far less crackling), with a choice of output buffer size.
 - **v36.28 → v36.31**: whole mix out of the phone's jack, tablet mic tab, triplet rolls, multi-speed stutter, true-silence drop, clear MASTER / FOLLOWER roles in JAM.
 - **v36.19 → v36.27**: hand tracking camera, one fader per deck (no more crossfader), smooth or instant BPM changes, 3 new custom 369 FX.
-- **Coming next**: an Android app.
+- **Coming next**: REVERB and DELAY modules in MODUL, the PC computing the 303, bass and 808 itself, a PC FX tab with inputs into MODUL, longer sequences, and an Android app.
 
 ---
 
