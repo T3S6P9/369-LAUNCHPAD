@@ -21,19 +21,32 @@
 
 ## 🎛️ La tablette : 369 LAUNCHPAD
 
-- **4 decks (A · B · C · D)** de pads, tous calés sur la même grille de tempo, chacun avec **son fader** directement dans sa case, comme sur une table de mixage
+- **8 decks (A à H)** de pads, tous calés sur la même grille de tempo, chacun avec **son fader** directement dans sa case, comme sur une table de mixage
 - **Boucles calées sur le BPM**, quantisées à la mesure, une seule case par colonne, avec un camembert qui montre où en est chaque boucle
 - **LOOP** : la sortie se fige sur 16 à ½ temps, les effets jouent par-dessus, et elle suit les changements de séquence
 - **BPM PROGRESSIF** (le tempo glisse sur 16 temps) ou **DIRECT**
 - **3 familles d'effets** :
   - **COLOR FX** : 8 effets pilotés au doigt sur un pad XY, envoyés seulement sur les colonnes choisies
-  - **EFFETS SUR** : chaque deck (A · B · C · D), l'ACID et MODUL passent dans les effets ou restent secs
+  - **EFFETS SUR** : chaque deck (A à H), l'ACID, MODUL et le SYNTH passent dans les effets ou restent secs
   - **BEAT FX** : effets rythmiques au tempo (echo, roll avec triolets…)
   - **369 FX** : 10 effets maison qui bougent en rythme, GATE 369, PUMP, CRUSH, SWELL ECHO, SHIFT 369, WARP, RISE PUMP, REFLECT ECHO, MULTI DELAY et **STRESS 369** (le tempo stresseur), jusqu'à 3 empilés
   - **PAD FX** : la grille devient 64 effets à tenir au doigt (8 familles, 4 variations, LOCK), comme sur un contrôleur DJ
 - **Macros de live** : BUILD, DROP (un vrai silence de 1 à 4 temps, puis l'impact) et STUTTER (plusieurs roulements, jusqu'à l'accélération), toutes sur le temps fort
 - **Onglet MIC** : le micro de la tablette, avec une porte de bruit sélective
+- **Un menu ☰** : en haut, seulement STOP, REC, FX, BPM et VOL ; le reste est rangé dans le menu, l'aide derrière ? HELP
 - **Réseau neuronal visuel** qui s'allume à chaque pad, et une électricité dans les cases qui suit le volume de chaque deck
+
+## 📲 PAD TEL : le PAD dans le téléphone
+
+<p align="center">
+  <img src="captures/padtel_v36.75.jpg" alt="PAD TEL sur téléphone : 4 decks, 16 pads, BEAT FX et le XY" width="28%">
+  &nbsp;
+  <img src="captures/acid_tel_v36.76.jpg" alt="369 ACID sur téléphone : la ligne 303, le piano et le SQUELCH" width="28%">
+</p>
+
+- **Le PAD en léger** : 4 decks, 16 pads, l'ACID avec le SYNTH, BEAT FX, COLOR FX avec le XY et 369 FX
+- **Tout tient sur l'écran**, sans défiler ; les réglages rares sont dans le menu ☰
+- **Le téléphone joue seul**, sans tablette ; relié à la main, il prend seulement le tempo de la tablette
 
 ## 📱 Le téléphone : 963 XY
 
@@ -55,7 +68,9 @@
 - **BASSE 808** : un sinus saturé avec glide, plusieurs formes d'onde (dont SAW), un 2e oscillateur pour la **REESE**, un **LFO JUNGLE** et un **SIDECHAIN** calés sur le tempo
 - **DRUMS** : **8 pistes de samples** (un kit 808 fourni, ou tes propres sons, fichier par fichier ou par dossier), **8 ou 16 pas**, un **effet par piste**, et des cases découpées en 2, 3, 4 ou 6 coups
 - **MODUL 369** : un **synthé modulaire** de 12 modules (2 oscillateurs, bruit + sample & hold, **SAMPLE** jusqu'à 4 voix, filtre LP / BP / HP / 303, 2 plieurs d'onde dont le **WAVEFOLDER**, VCA, **MULTIGRAIN** avec FREEZE, enveloppe, **LFO 369** et **SÉQ 369** de 3, 6, 9, 8 ou 16 pas, calés sur le tempo). Il sonne sans câble ; on branche **au doigt** ou à la souris (une sortie, puis une entrée), jusqu'à 4 câbles par prise. Il a **24 patchs** en 3 banques (TECHNO, ACID / PSY, AMBIENT / FX), et les notes du 303 et de la basse, le kick et le geste du téléphone peuvent le piloter. Le **SAMPLE** fait d'un son (un fichier, le micro, ou MODUL lui-même) une source du synthé.
-- **ACID · BASSE · DRUMS · MODUL** : un bouton lance chaque partie, et le STOP du PAD arrête tout
+- **SYNTH** : un 5e instrument, 3 oscillateurs, FM et RING, UNISON, MONO ou POLY, filtre 12 / 24 dB avec DRIVE, 2 LFO, ARPÉGIATEUR, ACCORDS, un XY de jeu et **24 patchs**
+- **DRUMS en grand** : **19 styles** (MINIMAL, DETROIT, WAREHOUSE, SCHRANZ, PSYCHEDELIC, AMEN…), un CHANCE par pas, MUTATION, FILL ; **SAVE SET** pour garder ses réglages
+- **ACID · BASSE · DRUMS · MODUL · SYNTH** : un bouton lance chaque partie, et le STOP du PAD arrête tout
 - **LIVE** : une page pour jouer au doigt, avec les drums en NOTE REPEAT, 8 **PUNCH FX** tenus (loop, stutter, tape stop, à l'envers…) et la transposition en direct
 - Jouable sur la tablette, sur un téléphone ou sur un PC, à **2, 3 ou 4 doigts**, et au **geste** : chaque page a ses mouvements, et **GESTURE ALL** pilote d'un seul geste l'ACID, la BASSE, les DRUMS et MODUL ensemble
 
@@ -132,10 +147,12 @@
 
 **369 LAUNCHPAD** is a live performance instrument built for the browser.
 
-- **On the tablet**: 4 decks of tempo-synced loops with one fader per deck, three effect families (including 9 custom rhythmic **369 FX**), live macros (build, a true-silence drop, multi-speed stutter) and a mic tab.
+- **On the tablet**: 8 decks of tempo-synced loops with one fader per deck, three effect families (including 9 custom rhythmic **369 FX**), live macros (build, a true-silence drop, multi-speed stutter) and a mic tab.
 - **On the phone (963 XY)**: an XY remote with a **camera mode** (your hand becomes the finger) and a **voice mode** (pure, robot, harmonic, synth or pitch-shifted vocals played by the tablet). The phone's **jack works both ways**: the whole mix out to a speaker, or a mic in, straight into the vocoder, with a headphone return that can leave out your own voice.
 - **369 ACID**: a 303 acid line, an 808-style bass and an **8-track sample drum machine** (808 kit included, or load your own files or a whole folder), with one effect per track, triplet and sextuplet rolls, long notes, 4 patterns, scale-locked mutation, and a tempo-synced LFO and sidechain. A **LIVE** page for finger drumming (note repeat, 8 hold-to-play punch FX, live transpose), one button per part (ACID, BASS, DRUMS, MODUL), and per-page phone gestures. Multi-touch: 2 to 4 fingers at once.
 - **MODUL 369**: a modular synth inside the ACID: 12 modules (2 oscillators, noise + sample & hold, **SAMPLE** with up to 4 voices, LP / BP / HP / 303 filter, two wavefolders, VCA, a **MULTIGRAIN** grain cloud with freeze, envelope, tempo-synced LFO 369 and SEQ 369 with 3, 6, 9, 8 or 16 steps). It plays without cables, you patch with your finger or the mouse (up to 4 cables per input), it has 24 patches in 3 banks, and the 303 and bass notes, the kick and the phone gesture can drive it.
+- **SYNTH**: a 5th instrument with 3 oscillators, FM and ring, unison, mono or poly, a 12 / 24 dB filter with drive, 2 LFOs, an arpeggiator, chords and 24 patches. A big **DRUMS** page with 19 styles and per-step chance.
+- **PAD TEL**: a light PAD for the phone (4 decks, 16 pads, the ACID, BEAT FX, COLOR FX + XY, 369 FX), everything on one screen.
 - **GESTURE ALL** (phone): one gesture drives the ACID, BASS, DRUMS and MODUL together, each with its own page's moves.
 - **THE SOUND COMES FROM**: pick the one device that plays everything: the **tablet**, a **phone** (out of its jack) or a **PC** (out of its sound card), with or without the tablet. If a second device takes over, the last one wins and the other steps back on its own.
 - **PC page**: a 4th start button lays the ACID out for a computer screen: the MODUL rack large on the left, the open module, sequencer and output on the right, sized to the window, mouse-wheel fine tuning, a SEQ page with all 4 sequences, and keyboard shortcuts. The PC and tablet servers link up on their own.

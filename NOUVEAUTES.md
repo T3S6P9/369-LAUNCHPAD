@@ -13,6 +13,51 @@
 
 ## Décembre 2026
 
+### v36.77 · 12 décembre · SANS LAG
+- **La tablette ne rame plus.** L'oscilloscope du fond était redessiné à chaque image, en plein écran, et forçait toute la grille à se redessiner aussi. Maintenant, il se dessine 20 fois par seconde au plus, à demi-résolution, sur sa propre couche. Il reste le même à l'œil.
+  - Mesuré sur le banc, avec un processeur ralenti 4 fois : les blocages passent d'**environ 210 à 40-70** en 20 s, et le plus long de **147 à 70-90 ms**.
+- **L'ACID ne perd plus de doubles croches** quand la tablette bloque un instant. La séquence prépare ses notes un peu plus en avance quand l'appareil est occupé, puis revient à la normale après 20 s calmes. Sur le banc : **0 pas perdu** pendant 8 blocages de 150 à 300 ms (avant : 9 ou 10).
+- **MODUL reste calé sur le son du PAD** au téléphone, à 2 ms près, sans trou.
+
+### v36.76 · 9 décembre · moins de choses à l'écran, plus de trous au téléphone
+- **Un menu ☰ sur la tablette.** En haut, il ne reste qu'une ligne : STOP, REC, FX, BPM, VOL et ☰. CLEAR, SAVE SET, LOAD SET, la grille et le son sont rangés dans le menu, l'aide derrière **? HELP**. La page passe de 2 781 à 1 556 pixels de haut.
+- **369 ACID** a aussi son menu ☰ : LE SON SORT DE et les SETS y sont rangés, et le bouton montre d'où sort le son.
+- Sur le téléphone, **MOUVEMENTS et SIDECHAIN se replient** d'un doigt sur leur titre.
+- **MODUL ICI sans trous.** Quand le son de la tablette arrive en retard par le Wi-Fi, le téléphone rejoue la mesure d'avant, au même endroit de la boucle, puis repart sur le vrai son sans saut. Sur le banc : 0 trou, contre 4 avant.
+
+<p align="center">
+  <img src="captures/tablette_menu_v36.76.jpg" alt="369 LAUNCHPAD v36.76 sur tablette : le menu PAD SETTINGS ouvert au-dessus des 8 decks" width="46%">
+  &nbsp;
+  <img src="captures/acid_menu_v36.76.jpg" alt="369 ACID v36.76 sur téléphone : le menu SETTINGS avec SOUND FROM et les SETS" width="24%">
+</p>
+
+### v36.75 · 6 décembre · PAD TEL, 8 decks
+- **PAD TEL**, un 5e bouton sur la page d'accueil : **le PAD en léger pour le téléphone**. 4 decks, 16 pads, l'ACID avec le SYNTH, BEAT FX, COLOR FX avec le XY et 369 FX, sans MODUL. Tout tient sur l'écran, sans défiler. Il calcule environ 4 fois moins que le PAD de la tablette sur le même écran.
+- **8 decks sur la tablette** (A à H), et 11 boutons dans EFFETS SUR.
+- **Le SYNTH a sa propre sortie** : il passe dans les effets ou reste sec, sans toucher l'ACID.
+
+<p align="center">
+  <img src="captures/padtel_v36.75.jpg" alt="PAD TEL v36.75 sur téléphone : 4 decks, 16 pads, BEAT FX et le XY" width="24%">
+  &nbsp;
+  <img src="captures/padtel_menu_v36.75.jpg" alt="PAD TEL v36.75 : le menu des réglages" width="24%">
+  &nbsp;
+  <img src="captures/tablette_v36.77.jpg" alt="369 LAUNCHPAD sur tablette : les 8 decks A à H et la barre du haut réduite" width="38%">
+</p>
+
+### v36.74 · 5 décembre · le MÉGA SYNTHÉ, la page DRUMS en grand
+- **SYNTH**, un 5e instrument dans l'ACID : 3 oscillateurs, FM et RING, UNISON, MONO ou POLY (6 voix), un filtre LP / BP / HP 12 ou 24 dB avec DRIVE, 2 enveloppes, 2 LFO calés sur le tempo, un ARPÉGIATEUR, des ACCORDS dans la séquence et un XY de jeu.
+  - **24 patchs** en 3 banques : BASSES (SUB FM, REESE, 101 BASS…), LEADS (DARK LEAD, HOOVER, ARP FM…) et CHORDS · FX (DUB CHORD, DETROIT PAD, RAVE STAB, SUPERSAW…).
+  - Il pompe avec le SIDECHAIN, et il peut entrer dans MODUL.
+- **La page DRUMS en grand** : **19 styles** (MINIMAL, DETROIT, DUB, WAREHOUSE, SCHRANZ, PSYCHEDELIC, AMEN, DRILL PSY…), un **CHANCE** par pas, MUTATION et FILL.
+- **SAVE SET de l'ACID** : 4 cases, et un fichier pour garder ses réglages.
+
+<p align="center">
+  <img src="captures/pc_synth_v36.74.jpg" alt="La page PC v36.74 : le SYNTH avec sa séquence, ses patchs, ses oscillateurs, son filtre, ses LFO et son ARP" width="88%">
+</p>
+<p align="center">
+  <img src="captures/pc_drums_v36.74.jpg" alt="La page PC v36.74 : les DRUMS en grand, 19 styles et 8 pistes" width="88%">
+</p>
+
 ### v36.73 · 4 décembre · le GESTE de MODUL réparé, GESTURE ALL
 - **Le GESTE de MODUL remarche.** Deux bugs le bloquaient :
   - depuis la v36.69, le premier geste coupait le MULTIGRAIN ;
@@ -409,6 +454,10 @@
 
 ## English (short)
 
+- **v36.77 (12 Dec), NO LAG**: the background scope no longer makes the tablet lag. It now redraws 20 times a second at most, at half resolution, on its own layer, and looks the same. On the bench, with a 4x slower CPU, stalls drop from about 210 to 40-70 in 20 s, and the longest from 147 to 70-90 ms. The ACID no longer drops 16th notes when the tablet stalls: it schedules a little further ahead while the device is busy (0 steps lost through 8 stalls of 150-300 ms, against 9 or 10 before).
+- **v36.76 (9 Dec)**: less on screen. A **☰ menu** on the tablet (the top keeps only STOP, REC, FX, BPM, VOL), and on 369 ACID (SOUND FROM and the SETS); help behind **? HELP**; MOVES and SIDECHAIN fold away on the phone. **MODUL HERE without gaps**: when the tablet's sound arrives late over Wi-Fi, the phone replays the previous bar at the same spot in the loop, then slips back onto the real sound.
+- **v36.75 (6 Dec)**: **PAD TEL**, a light PAD for the phone (4 decks, 16 pads, the ACID with the SYNTH, BEAT FX, COLOR FX + XY, 369 FX, no MODUL), everything on one screen, about 4 times less work than the tablet PAD. **8 decks** on the tablet (A to H). The SYNTH gets its own output, wet or dry.
+- **v36.74 (5 Dec)**: **SYNTH**, a 5th instrument: 3 oscillators, FM and ring, unison, mono or poly, a 12 / 24 dB filter with drive, 2 envelopes, 2 tempo-synced LFOs, an arpeggiator, chords in the sequence, a play XY and 24 patches (basses, leads, chords and FX). A big **DRUMS** page with 19 styles, per-step CHANCE, mutation and fill. **SAVE SET** for the ACID.
 - **v36.73**: the MODUL **GESTURE** works again. A name clash broke the MULTIGRAIN after the first gesture, and in PC mode the phone's gestures never reached the PC. The gesture now glides, with no steps, and eases back when you let go. **GESTURE ALL**, a new phone page: one gesture drives the ACID, BASS, DRUMS and MODUL together (the ones you switch on), each with its own page's moves. Tilt and four filters move at once, shake and all four hit at once, lift and everything jumps an octave.
 - **v36.72**: in PC mode, the delay from the tablet to the PC's sound card drops from about 310 ms to about 190 ms (bench, no Wi-Fi). The status line also shows the sound card's own latency.
 - **Video (4 Dec)**: [MODUL × DECKS](video/369_LAUNCHPAD_MODUL_x_DECKS_v36.71.mp4), 1 min, a heavy 130 BPM track: the decks, the 808 and the 303, then a dive into MODUL (cables, wavefolder, multigrain freeze), with two real drops.
