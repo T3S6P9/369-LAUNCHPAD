@@ -13,6 +13,13 @@
 
 ## Décembre 2026
 
+### v36.78 · 15 décembre · la réserve apprend le Wi-Fi, le BPM LOG compte les coupures
+- **Le son reçu par le Wi-Fi apprend la taille des retards** (MODUL ICI, le PC, le téléphone 963 XY, le JAM). Après un trou, la réserve grandit pour couvrir ce retard la prochaine fois, jusqu'à 0,45 s, puis redescend doucement quand le Wi-Fi est calme. C'est le principe des outils de jam en réseau (le NetEQ de WebRTC, SonoBus).
+  - Sur le banc, avec 8 retards de 350 ms : **8 trous avant, 1 maintenant**. MODUL reste calé à moins de 2 ms.
+  - Au premier trou, MODUL ICI rejoue une ou deux doubles croches, sur la grille, pour remplir sa réserve. Ensuite, c'est stable.
+- **Le BPM LOG compte les problèmes** depuis le lancement : coupures du son (Chrome 146+), doubles croches de l'ACID perdues, départs de pads en retard. On peut mesurer chaque réglage.
+- **[Jouer sans lag](CONSEILS_LIVE.md)** : les réglages de la tablette, du téléphone et de la box, issus d'une recherche sur le lag.
+
 ### v36.77 · 12 décembre · SANS LAG
 - **La tablette ne rame plus.** L'oscilloscope du fond était redessiné à chaque image, en plein écran, et forçait toute la grille à se redessiner aussi. Maintenant, il se dessine 20 fois par seconde au plus, à demi-résolution, sur sa propre couche. Il reste le même à l'œil.
   - Mesuré sur le banc, avec un processeur ralenti 4 fois : les blocages passent d'**environ 210 à 40-70** en 20 s, et le plus long de **147 à 70-90 ms**.
@@ -454,6 +461,7 @@
 
 ## English (short)
 
+- **v36.78 (15 Dec)**: the sound received over Wi-Fi (MODUL HERE, the PC, the 963 XY phone, JAM) learns how long the Wi-Fi delays last: after a gap, the buffer grows to cover it next time (up to 0.45 s), then shrinks slowly. Bench, 8 delays of 350 ms: 8 gaps before, 1 now. The BPM LOG counts sound dropouts (Chrome 146+), lost 16th notes and late starts. New page: [Playing without lag](CONSEILS_LIVE.md).
 - **v36.77 (12 Dec), NO LAG**: the background scope no longer makes the tablet lag. It now redraws 20 times a second at most, at half resolution, on its own layer, and looks the same. On the bench, with a 4x slower CPU, stalls drop from about 210 to 40-70 in 20 s, and the longest from 147 to 70-90 ms. The ACID no longer drops 16th notes when the tablet stalls: it schedules a little further ahead while the device is busy (0 steps lost through 8 stalls of 150-300 ms, against 9 or 10 before).
 - **v36.76 (9 Dec)**: less on screen. A **☰ menu** on the tablet (the top keeps only STOP, REC, FX, BPM, VOL), and on 369 ACID (SOUND FROM and the SETS); help behind **? HELP**; MOVES and SIDECHAIN fold away on the phone. **MODUL HERE without gaps**: when the tablet's sound arrives late over Wi-Fi, the phone replays the previous bar at the same spot in the loop, then slips back onto the real sound.
 - **v36.75 (6 Dec)**: **PAD TEL**, a light PAD for the phone (4 decks, 16 pads, the ACID with the SYNTH, BEAT FX, COLOR FX + XY, 369 FX, no MODUL), everything on one screen, about 4 times less work than the tablet PAD. **8 decks** on the tablet (A to H). The SYNTH gets its own output, wet or dry.

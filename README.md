@@ -7,7 +7,7 @@
 *Un launchpad audio live, qui tourne dans le navigateur d'une tablette, avec le téléphone comme télécommande et le PC en grand écran.*
 *A live audio launchpad running in a tablet's browser, with your phone as the remote and your PC as the big screen.*
 
-[Instagram @the_stoned_psylosopher](https://www.instagram.com/the_stoned_psylosopher/) · **[📰 Nouveautés / What's new](NOUVEAUTES.md)**
+[Instagram @the_stoned_psylosopher](https://www.instagram.com/the_stoned_psylosopher/) · **[📰 Nouveautés / What's new](NOUVEAUTES.md)** · **[🎚️ Jouer sans lag](CONSEILS_LIVE.md)**
 
 </div>
 
@@ -159,7 +159,7 @@
 - The interface is in English.
 - **JAM mode**: several devices share one tempo set by the master. In "master output" mode, everyone's pads *and effects* play through a single speaker. A **session key** keeps strangers out.
 
-See **[NOUVEAUTES.md](NOUVEAUTES.md)** for the full progress log.
+See **[NOUVEAUTES.md](NOUVEAUTES.md)** for the full progress log, and **[CONSEILS_LIVE.md](CONSEILS_LIVE.md)** for the device settings that avoid lag.
 
 ---
 
