@@ -13,6 +13,93 @@
 
 ## Décembre 2026
 
+### v36.86 · 25 décembre · SACRED WAVE dans la tablette
+- **Sacred Wave Live entre dans le launchpad.** C'est mon instrument d'ambiance sacrée, entièrement synthétisé en direct : drone, fréquences, bols tibétains et de cristal, gongs, tanpura, chœur, nuage granulaire, océan et binaural. Un guide fait évoluer la séance en 5 phases.
+- **Le bouton SACRED** de la tablette ouvre sa tranche :
+  - START, GUIDE, AUTO, FOLLOW ;
+  - les frappes BOWL, RUB, CRYSTAL et GONG ;
+  - les volumes : VOLUME, DRONE, BOWLS, CHOIR, CLOUD et OCEAN ;
+  - NEXT PHASE, DUCK et LIGHT.
+- **SOUND FROM : THIS TABLET.** Sacred Wave joue dans la tablette, dans le même mix que les pads : il suit VOL, et passe par le limiteur et le REC.
+- **SOUND FROM : PHONE / PC.** Il joue sur un téléphone ou le PC, ouvert depuis le serveur 369, et se relie tout seul.
+- **Il suit le live :**
+  - **AUTO** le démarre quand les pads jouent, même sans l'ACID, et l'arrête 8 s après ;
+  - **FOLLOW** ouvre ses couches avec l'énergie des pads ;
+  - **DUCK** le baisse quand les pads tapent fort.
+- **Économe.** Dans la tablette, il ne dessine rien et ses réverbes sont plus courtes. Au banc, avec un processeur ralenti 4 fois : environ **un tiers de calcul en moins** sur la page, et **un quart en moins** pour son son.
+- **LIGHT** le passe en qualité légère sans couper le son. Si la tablette rame, la tranche le dit.
+
+<p align="center">
+  <img src="captures/sacred_tablette_v36.86.jpg" alt="369 LAUNCHPAD v36.86 sur tablette : la tranche SACRED WAVE ouverte, SOUND FROM THIS TABLET, la phase ANCRAGE qui joue" width="46%">
+  &nbsp;
+  <img src="captures/sacred_wave_tel_v36.86.jpg" alt="Sacred Wave Live sur téléphone : la fleur de vie dorée, la phase ANCRAGE à 174 Hz, le guide actif" width="24%">
+</p>
+
+### APK n°2 · 25 décembre · l'appli Android, toujours en essai
+- **La v36.86 est dedans**, avec Sacred Wave. Elle s'installe par-dessus la n°1, et les réglages et les sets restent.
+- **La page ne ferme plus l'appli.** Si elle plante, par exemple quand Android manque de mémoire avec beaucoup de samples, l'appli la recharge toute seule. Le serveur continue, et le PC et les téléphones restent reliés.
+- **Écran éteint, la page reste prioritaire** : Android ne la ralentit plus pendant que le son tourne.
+- L'appli n'est pas encore distribuée.
+
+### v36.85 · 24 décembre · la tablette pilotée du PC, BASSE, LABO, MODUL
+- **La page PAD du PC** : la grille de la tablette sur le PC, avec les noms des samples, les decks, les scènes ▶, le volume des pistes, STOP, les 8 effets et un XY. Tu cliques sur le PC, et la tablette joue sur son Q.
+- **Le mode BIG** (touche G) : SYNTH et MODUL prennent tout l'écran du PC. Il y a aussi de nouveaux raccourcis clavier.
+- **Le menu Q** (OFF à 4 BARS) dans 369 ACID, le PAD TEL et la page PC : il règle le Q de la tablette.
+- **Une icône 369 LAUNCHPAD sur le bureau du PC** : un double-clic lance le serveur et ouvre la page PC comme une appli.
+- **BASSE** :
+  - trois formes de plus, TRIANGLE, SQUARE et PULSE, au même volume perçu que la SINE ;
+  - un fader **SUB** qui ajoute une octave en dessous ;
+  - **12 patchs** : 808 BOOM, REESE, NEURO, WOBBLE, ACID SUB, DUB, TECHNO, MOOG…
+- **LABO** :
+  - **SEND → DRUMS 1 à 8 / FREE PAD** : le son part directement sur la tablette, depuis n'importe quel poste ;
+  - une rangée **EFFECTS** : RING, FILTER 2 et ECHO ;
+  - deux DRIVE de plus : FUZZ et RECT. ;
+  - **56 presets**, avec un tri par famille.
+- **MODUL : 96 presets.** Quatre banques de plus : DRUM & BASS, BREAKCORE, INDUSTRIAL et IDM. Ça fait 12 banques, toutes au même volume.
+- **PAD TEL** : MOD revient dans FX ON, et l'écran est plus aéré sur les grands téléphones. GESTURE ALL a un réglage **SENS**, et le REC est plus solide.
+
+<p align="center">
+  <img src="captures/labo_tel_v36.85.jpg" alt="369 ACID v36.85 sur téléphone : le LABO SONS, GENERATE par famille, les presets KICK, SEND vers DRUMS 1 à 8 ou FREE PAD" width="24%">
+</p>
+
+### v36.84 · 23 décembre · REC sur chaque poste
+- **369 ACID, la page PC et 963 XY ont un bouton ● REC.** Il enregistre là où sort le son. Tous les postes voient le même REC : ● WAITING, puis ■ 0:12 TAB.
+- **Le téléphone** a des boutons plus hauts, et son menu ☰ n'est plus caché en plein écran.
+- **Le PC** : aucun bouton sous 11 px, SYNTH en 3 colonnes, et le LAB avec ses 10 modules ouverts ensemble. Tout tient sur un écran.
+
+### v36.83 · 23 décembre · GESTURE ALL et MODUL dans le PAD TEL
+- **GESTURE ALL dans le PAD TEL** : pencher, secouer ou lever le téléphone pilotent ensemble ACID, BASS, DRUMS, MODUL et SYNTH. Le geste continue pendant que tu joues les pads.
+- **MODUL revient dans le PAD TEL.** Il démarre coupé et ne calcule rien tant qu'il est coupé.
+
+### v36.82 · 22 décembre · les parties EN TEMPS, 136 patchs SYNTH, PAD FX MOD
+- **ACID, BASS, DRUMS, MODUL et SYNTH se lancent comme les pads**, sur le Q. Tu touches à l'avance, le bouton clignote en jaune, et la partie part ou s'arrête pile sur le 1 (mesuré à moins d'1 ms).
+- **SYNTH : 136 patchs**, une banque par style : HOUSE, TECHNO, TRANCE, PSY · GOA, DNB · JUNGLE, DUBSTEP, HIP-HOP · TRAP, SYNTHWAVE, AMBIENT, DUB · REGGAE, FUNK · DISCO, POP · EDM, WORLD, CINEMA · FX. Le ● REC écrit chaque note sur le pas le plus proche, et ↶ UNDO remet la séquence d'avant.
+- **PAD FX : la colonne MOD.** PHASER, PH. LENT, FLANGER, JET, LFO 1/8, PHA+FLA, LFO+PHA, MIX 369 : des modulations calées sur le tempo, avec les VARIATIONS A à D.
+- **Le REC attend le son** : il affiche WAITING et démarre au premier son, sans blanc au début.
+
+### v36.81 · 20 décembre · LABO SONS, 22 styles DRUMS
+- **LABO SONS : fabrique tes percus.** C'est une 6e page dans l'ACID, sur le téléphone, la tablette et le PC :
+  - un petit synthé modulaire de 10 modules, avec des câbles libres ;
+  - un bouton **GENERATE** par famille : kick, snare, clap, hat, tom, rim, perc, metal et FX ;
+  - **MUTATION** ;
+  - le son se télécharge en WAV 24 bits, ou se garde dans **MY SOUNDS**.
+- **DRUMS : 22 styles.** Trois de plus : ACID TECHNO, ETHEREAL DUB et INDUSTRIAL.
+
+### v36.80 · 19 décembre · 64 presets MODUL, les dossiers des decks E à H
+- **MODUL** : deux banques de plus, FULL ON / GOA et DUB / DEEP, toutes au même volume.
+- **DOSSIER** : les sous-dossiers « deck e », « E », « 5 »… vont enfin sur leur deck, jusqu'à H.
+
+### APK n°1 · 19 décembre · l'appli Android, en essai
+- **La tablette n'a plus besoin de Termux** : une APK fait à la fois le serveur et la page.
+- **Le serveur est récrit en Java.** Il tourne avec une notification, pour qu'Android ne l'endorme pas, et garde le Wi-Fi en mode faible latence.
+- **Le PC garde son serveur habituel**, et se relie à la tablette comme avant.
+
+### v36.79 · 18 décembre · 16 presets MODUL de plus
+- **Deux banques de plus** :
+  - DARK PSY : DARK ROLL, NIGHT ZAP, FOREST S+H, PHRYGIAN 303…
+  - INDUS / RAVE : HOOVER, RAVE STAB, INDUS GRIND, SCHRANZ…
+- Ça fait **48 presets**, au même volume que les anciens.
+
 ### v36.78 · 15 décembre · la réserve apprend le Wi-Fi, le BPM LOG compte les coupures
 - **Le son reçu par le Wi-Fi apprend la taille des retards** (MODUL ICI, le PC, le téléphone 963 XY, le JAM). Après un trou, la réserve grandit pour couvrir ce retard la prochaine fois, jusqu'à 0,45 s, puis redescend doucement quand le Wi-Fi est calme. C'est le principe des outils de jam en réseau (le NetEQ de WebRTC, SonoBus).
   - Sur le banc, avec 8 retards de 350 ms : **8 trous avant, 1 maintenant**. MODUL reste calé à moins de 2 ms.

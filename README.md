@@ -33,8 +33,29 @@
   - **PAD FX** : la grille devient 64 effets à tenir au doigt (8 familles, 4 variations, LOCK), comme sur un contrôleur DJ
 - **Macros de live** : BUILD, DROP (un vrai silence de 1 à 4 temps, puis l'impact) et STUTTER (plusieurs roulements, jusqu'à l'accélération), toutes sur le temps fort
 - **Onglet MIC** : le micro de la tablette, avec une porte de bruit sélective
-- **Un menu ☰** : en haut, seulement STOP, REC, FX, BPM et VOL ; le reste est rangé dans le menu, l'aide derrière ? HELP
+- **Un menu ☰** : en haut, seulement STOP, REC, FX, BPM, VOL et **SACRED** ; le reste est rangé dans le menu, l'aide derrière ? HELP
 - **Réseau neuronal visuel** qui s'allume à chaque pad, et une électricité dans les cases qui suit le volume de chaque deck
+
+## 🌊 SACRED WAVE : l'ambiance sacrée, dans la tablette
+
+<p align="center">
+  <img src="captures/sacred_tablette_v36.86.jpg" alt="369 LAUNCHPAD sur tablette : la tranche SACRED WAVE, SOUND FROM THIS TABLET, la phase ANCRAGE qui joue" width="46%">
+  &nbsp;
+  <img src="captures/sacred_wave_tel_v36.86.jpg" alt="Sacred Wave Live sur téléphone : la fleur de vie dorée et le guide actif" width="24%">
+</p>
+
+- **Sacred Wave Live** : un instrument d'ambiance, entièrement synthétisé en direct (drone, fréquences, bols tibétains et de cristal, gongs, tanpura, chœur, nuage granulaire, océan, binaural), avec un **guide** qui fait évoluer la séance en 5 phases
+- **Le bouton SACRED** de la tablette le pilote :
+  - START, GUIDE, AUTO, FOLLOW ;
+  - BOWL, RUB, CRYSTAL, GONG ;
+  - les volumes de chaque couche ;
+  - NEXT PHASE, DUCK, LIGHT
+- **Il sort de la tablette**, dans le même mix que les pads (VOL, limiteur, REC), ou d'un **téléphone ou du PC**, qui se relie tout seul
+- **Il suit le live** :
+  - **AUTO** démarre et arrête avec les pads ;
+  - **FOLLOW** s'ouvre avec leur énergie ;
+  - **DUCK** baisse quand ils tapent fort
+- **Économe** : LIGHT, une qualité légère, sans couper le son
 
 ## 📲 PAD TEL : le PAD dans le téléphone
 
@@ -65,12 +86,16 @@
 
 - **303** : une ligne acid de 16 pas (accent, slide, notes longues), 4 motifs, gamme et mutation, plusieurs formes d'onde (dont TRIANGLE et SUPERSAW) et un **2e oscillateur**, un pad **SQUELCH** au doigt, ou au **geste** sur le téléphone (pencher, tourner)
 - **Filtre 303** à diodes (à côté de LP, BP, HP), **WOW** sur les accents, **MOUVEMENTS** enregistrés et rejoués en boucle, **PHASER**, **FLANGER** et delay **PING-PONG** calés sur le tempo
-- **BASSE 808** : un sinus saturé avec glide, plusieurs formes d'onde (dont SAW), un 2e oscillateur pour la **REESE**, un **LFO JUNGLE** et un **SIDECHAIN** calés sur le tempo
+- **BASSE 808** : un sinus saturé avec glide, 7 formes d'onde (dont SAW, TRIANGLE, SQUARE, PULSE), un fader **SUB** une octave en dessous, un 2e oscillateur pour la **REESE**, **12 patchs** (808 BOOM, NEURO, WOBBLE, DUB…), un **LFO JUNGLE** et un **SIDECHAIN** calés sur le tempo
 - **DRUMS** : **8 pistes de samples** (un kit 808 fourni, ou tes propres sons, fichier par fichier ou par dossier), **8 ou 16 pas**, un **effet par piste**, et des cases découpées en 2, 3, 4 ou 6 coups
-- **MODUL 369** : un **synthé modulaire** de 12 modules (2 oscillateurs, bruit + sample & hold, **SAMPLE** jusqu'à 4 voix, filtre LP / BP / HP / 303, 2 plieurs d'onde dont le **WAVEFOLDER**, VCA, **MULTIGRAIN** avec FREEZE, enveloppe, **LFO 369** et **SÉQ 369** de 3, 6, 9, 8 ou 16 pas, calés sur le tempo). Il sonne sans câble ; on branche **au doigt** ou à la souris (une sortie, puis une entrée), jusqu'à 4 câbles par prise. Il a **24 patchs** en 3 banques (TECHNO, ACID / PSY, AMBIENT / FX), et les notes du 303 et de la basse, le kick et le geste du téléphone peuvent le piloter. Le **SAMPLE** fait d'un son (un fichier, le micro, ou MODUL lui-même) une source du synthé.
-- **SYNTH** : un 5e instrument, 3 oscillateurs, FM et RING, UNISON, MONO ou POLY, filtre 12 / 24 dB avec DRIVE, 2 LFO, ARPÉGIATEUR, ACCORDS, un XY de jeu et **24 patchs**
-- **DRUMS en grand** : **19 styles** (MINIMAL, DETROIT, WAREHOUSE, SCHRANZ, PSYCHEDELIC, AMEN…), un CHANCE par pas, MUTATION, FILL ; **SAVE SET** pour garder ses réglages
-- **ACID · BASSE · DRUMS · MODUL · SYNTH** : un bouton lance chaque partie, et le STOP du PAD arrête tout
+- **MODUL 369** : un **synthé modulaire** de 12 modules (2 oscillateurs, bruit + sample & hold, **SAMPLE** jusqu'à 4 voix, filtre LP / BP / HP / 303, 2 plieurs d'onde dont le **WAVEFOLDER**, VCA, **MULTIGRAIN** avec FREEZE, enveloppe, **LFO 369** et **SÉQ 369** de 3, 6, 9, 8 ou 16 pas, calés sur le tempo). Il sonne sans câble ; on branche **au doigt** ou à la souris (une sortie, puis une entrée), jusqu'à 4 câbles par prise. Il a **96 presets** en 12 banques, du TECHNO à l'IDM (ACID / PSY, DARK PSY, FULL ON / GOA, DUB / DEEP, DRUM & BASS, BREAKCORE, INDUSTRIAL…), et les notes du 303 et de la basse, le kick et le geste du téléphone peuvent le piloter. Le **SAMPLE** fait d'un son (un fichier, le micro, ou MODUL lui-même) une source du synthé.
+- **SYNTH** : un 5e instrument, 3 oscillateurs, FM et RING, UNISON, MONO ou POLY, filtre 12 / 24 dB avec DRIVE, 2 LFO, ARPÉGIATEUR, ACCORDS, un XY de jeu et **136 patchs**, une banque par style (HOUSE, TECHNO, PSY · GOA, DNB, DUBSTEP, AMBIENT, CINEMA…) ; le ● REC écrit les notes en temps
+- **DRUMS en grand** : **22 styles** (MINIMAL, DETROIT, WAREHOUSE, SCHRANZ, PSYCHEDELIC, AMEN, ACID TECHNO, INDUSTRIAL…), un CHANCE par pas, MUTATION, FILL ; **SAVE SET** pour garder ses réglages
+- **LABO SONS** : fabrique tes percus.
+  - Un petit synthé modulaire avec des câbles libres, et une rangée d'effets : RING, FILTER 2, ECHO.
+  - **GENERATE** par famille (kick, snare, clap, hat, tom, perc, metal, FX…), MUTATION et 56 presets.
+  - Le son part en WAV 24 bits, dans **MY SOUNDS**, ou directement sur une piste DRUMS ou un pad de la tablette.
+- **ACID · BASSE · DRUMS · MODUL · SYNTH** : un bouton lance chaque partie **en temps**, pile sur le 1 de la mesure (le Q), et le STOP du PAD arrête tout
 - **LIVE** : une page pour jouer au doigt, avec les drums en NOTE REPEAT, 8 **PUNCH FX** tenus (loop, stutter, tape stop, à l'envers…) et la transposition en direct
 - Jouable sur la tablette, sur un téléphone ou sur un PC, à **2, 3 ou 4 doigts**, et au **geste** : chaque page a ses mouvements, et **GESTURE ALL** pilote d'un seul geste l'ACID, la BASSE, les DRUMS et MODUL ensemble
 
@@ -98,10 +123,18 @@
 - **MODUL** : le rack en grand à gauche ; le module ouvert, la SÉQ 369, la sortie et les mouvements à droite. Tout tient à l'écran, et la taille suit la fenêtre
 - **ACID** : la 303 à gauche, le squelch et les mouvements à droite
 - À la souris : **glisser** une barre pour régler, la **molette** pour régler fin (Maj : plus vite)
-- **Tout tient à l'écran**, onglet par onglet, et un bouton **⛶ PLEIN ÉCRAN**
+- **Tout tient à l'écran**, onglet par onglet, et un bouton **⛶ PLEIN ÉCRAN** ; le mode **BIG** (touche G) donne tout l'écran à SYNTH ou MODUL
+- La page **PAD** : la grille de la tablette sur le PC (samples, decks, scènes, volumes, effets, XY). Tu cliques, la tablette joue sur son Q
+- Une **icône sur le bureau** : un double-clic lance le serveur et ouvre la page PC comme une appli ; un **● REC** sur chaque poste
 - La page **SEQ** (touche X) : les 4 séquences sur un seul écran, éditables à la souris, et des **raccourcis clavier** (H les montre)
 - En **ORDI**, tout sort de la carte son du PC
 - Le serveur du PC et celui de la tablette **se relient tout seuls**, et une nouvelle version passe de l'un à l'autre
+
+## 📦 L'appli Android (en essai)
+
+- La tablette peut se passer de Termux : **une appli** fait à la fois le serveur et la page, avec une notification pour qu'Android ne l'endorme pas
+- Si la page plante faute de mémoire, l'appli la recharge toute seule, sans couper le serveur
+- Elle n'est pas encore distribuée
 
 ## 🔗 JAM : plusieurs appareils, un seul son
 
@@ -150,12 +183,15 @@
 - **On the tablet**: 8 decks of tempo-synced loops with one fader per deck, three effect families (including 9 custom rhythmic **369 FX**), live macros (build, a true-silence drop, multi-speed stutter) and a mic tab.
 - **On the phone (963 XY)**: an XY remote with a **camera mode** (your hand becomes the finger) and a **voice mode** (pure, robot, harmonic, synth or pitch-shifted vocals played by the tablet). The phone's **jack works both ways**: the whole mix out to a speaker, or a mic in, straight into the vocoder, with a headphone return that can leave out your own voice.
 - **369 ACID**: a 303 acid line, an 808-style bass and an **8-track sample drum machine** (808 kit included, or load your own files or a whole folder), with one effect per track, triplet and sextuplet rolls, long notes, 4 patterns, scale-locked mutation, and a tempo-synced LFO and sidechain. A **LIVE** page for finger drumming (note repeat, 8 hold-to-play punch FX, live transpose), one button per part (ACID, BASS, DRUMS, MODUL), and per-page phone gestures. Multi-touch: 2 to 4 fingers at once.
-- **MODUL 369**: a modular synth inside the ACID: 12 modules (2 oscillators, noise + sample & hold, **SAMPLE** with up to 4 voices, LP / BP / HP / 303 filter, two wavefolders, VCA, a **MULTIGRAIN** grain cloud with freeze, envelope, tempo-synced LFO 369 and SEQ 369 with 3, 6, 9, 8 or 16 steps). It plays without cables, you patch with your finger or the mouse (up to 4 cables per input), it has 24 patches in 3 banks, and the 303 and bass notes, the kick and the phone gesture can drive it.
-- **SYNTH**: a 5th instrument with 3 oscillators, FM and ring, unison, mono or poly, a 12 / 24 dB filter with drive, 2 LFOs, an arpeggiator, chords and 24 patches. A big **DRUMS** page with 19 styles and per-step chance.
+- **MODUL 369**: a modular synth inside the ACID: 12 modules (2 oscillators, noise + sample & hold, **SAMPLE** with up to 4 voices, LP / BP / HP / 303 filter, two wavefolders, VCA, a **MULTIGRAIN** grain cloud with freeze, envelope, tempo-synced LFO 369 and SEQ 369 with 3, 6, 9, 8 or 16 steps). It plays without cables, you patch with your finger or the mouse (up to 4 cables per input), it has 96 presets in 12 banks (techno to IDM), and the 303 and bass notes, the kick and the phone gesture can drive it.
+- **SYNTH**: a 5th instrument with 3 oscillators, FM and ring, unison, mono or poly, a 12 / 24 dB filter with drive, 2 LFOs, an arpeggiator, chords and 136 patches in one bank per style. A big **DRUMS** page with 22 styles and per-step chance. Every part starts **in time**, right on the next bar.
+- **SOUND LAB**: build your own percussion with a small cable-patched synth: generate by family, mutate, 56 presets, and send the sound straight to a drum track or a tablet pad.
+- **SACRED WAVE**: a live-synthesized ambient instrument (drones, singing bowls, gongs, choir, granular cloud, ocean, binaural) with a 5-phase guide. The tablet's **SACRED** button drives it. It plays inside the tablet's mix (volume, limiter, recorder) or on a phone or the PC. It follows the pads (AUTO, FOLLOW, DUCK) and has a LIGHT mode for weaker tablets.
 - **PAD TEL**: a light PAD for the phone (4 decks, 16 pads, the ACID, BEAT FX, COLOR FX + XY, 369 FX), everything on one screen.
 - **GESTURE ALL** (phone): one gesture drives the ACID, BASS, DRUMS and MODUL together, each with its own page's moves.
 - **THE SOUND COMES FROM**: pick the one device that plays everything: the **tablet**, a **phone** (out of its jack) or a **PC** (out of its sound card), with or without the tablet. If a second device takes over, the last one wins and the other steps back on its own.
-- **PC page**: a 4th start button lays the ACID out for a computer screen: the MODUL rack large on the left, the open module, sequencer and output on the right, sized to the window, mouse-wheel fine tuning, a SEQ page with all 4 sequences, and keyboard shortcuts. The PC and tablet servers link up on their own.
+- **PC page**: a 4th start button lays the ACID out for a computer screen: the MODUL rack large on the left, the open module, sequencer and output on the right, sized to the window, mouse-wheel fine tuning, a SEQ page with all 4 sequences, a **PAD** page that plays the tablet's grid from the PC, a BIG mode, a desktop icon, and keyboard shortcuts. The PC and tablet servers link up on their own.
+- **Android app (in testing)**: the tablet can run without Termux; one app is both the server and the page.
 - The interface is in English.
 - **JAM mode**: several devices share one tempo set by the master. In "master output" mode, everyone's pads *and effects* play through a single speaker. A **session key** keeps strangers out.
 
