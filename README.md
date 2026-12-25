@@ -131,7 +131,7 @@
 
 - Plusieurs tablettes et téléphones se calent sur **le même tempo**, réglé par le maître.
 - En mode « son par le maître », chaque invité devient une télécommande : tout sort d'**une seule enceinte**, effets compris, jusqu'à 4 personnes.
-- Une **clé de session** garde les inconnus dehors.
+- Tout passe par **le même Wi-Fi** : seuls les appareils de ce réseau peuvent entrer.
 
 ## 🎬 Vidéos
 
@@ -158,7 +158,7 @@ De nouvelles vidéos de LP369X arrivent avec la version finale (v36.9).
 - **SOUND FROM**: one device plays everything (tablet, phone or PC); the last one to take over wins.
 - **PC page**: the instruments laid out for a computer screen, mouse-wheel tuning, BIG mode, sequence page, a PAD page that plays the tablet's grid, and keyboard shortcuts.
 - **Android app (in testing)**: server and page in one app; it opens the PAD on a tablet and PAD TEL on a phone; Android 16 ready; not distributed yet.
-- **JAM**: several devices on one tempo, one speaker, up to 4 players, protected by a session key.
+- **JAM**: several devices on one tempo, one speaker, up to 4 players, on the same Wi-Fi.
 - The interface is in English.
 
 See **[NOUVEAUTES.md](NOUVEAUTES.md)** for what's new, and **[CONSEILS_LIVE.md](CONSEILS_LIVE.md)** for the device settings that avoid lag.
