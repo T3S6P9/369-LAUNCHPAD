@@ -1,11 +1,11 @@
 # 🎚️ Jouer sans lag : les réglages des appareils
 
-369 LAUNCHPAD tourne dans Chrome, sur une tablette Android, avec un petit serveur dans Termux, et peut envoyer le son par le Wi-Fi à un téléphone ou à un PC. Ces réglages viennent d'une recherche sur les coupures, le lag et la dérive des séquences (décembre 2026). Ils ne demandent rien d'autre que les menus des appareils.
+LP369X tourne dans Chrome sur une tablette Android, avec un petit serveur dans Termux, ou dans l'appli Android LP369X. Il peut envoyer le son par le Wi-Fi à un téléphone ou à un PC. Ces réglages viennent d'une recherche sur les coupures, le lag et la dérive des séquences (décembre 2026). Ils ne demandent rien d'autre que les menus des appareils.
 
 ## Sur la tablette
 
 1. **Branchée au chargeur** pendant le jeu, sans coque, à l'abri du soleil. Branchée, Android ne passe pas en veille profonde (Doze), et le processeur chauffe moins vite.
-2. **Termux sans limite de batterie** : Paramètres › Applications › Termux › Batterie › **Sans restriction**.
+2. **Termux (ou l'appli LP369X) sans limite de batterie** : Paramètres › Applications › Termux (ou LP369X) › Batterie › **Sans restriction**.
 3. **Samsung** : Paramètres › Batterie › Limites d'utilisation en arrière-plan : Termux dans les **Applis jamais en veille**, et **Mettre les applis inutilisées en veille** désactivé.
 4. **Android 14 ou plus** : Options pour les développeurs › **Désactiver les restrictions des processus enfants**. Sinon, Android peut arrêter le serveur (« signal 9 »).
 5. Dans Termux, lancer le serveur avec **`termux-wake-lock`** devant : le processeur reste éveillé (ça marche seulement avec le n°2).
